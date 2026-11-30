@@ -9,12 +9,23 @@ import '@vaadin/horizontal-layout';
  */
 export class DemoReview extends LitElement {
     static styles = css`
+      :host {
+        display: block;
+        width: 100%;
+      }
+
       .button {
         cursor: pointer;
       }
 
+      vaadin-horizontal-layout {
+        width: 100%;
+        box-sizing: border-box;
+      }
+
       vaadin-text-area {
-        width: 35em;
+        flex: 1;
+        min-width: 0;
         height: 10rem;
       }
 
@@ -66,7 +77,7 @@ export class DemoReview extends LitElement {
                                       style="align-items: baseline">
 
             <vaadin-vertical-layout theme="spacing padding"
-                                      style="align-items: baseline">
+                                      style="align-items: stretch">
 
               ${outcome}
               <p>Things you can try:</p>
@@ -96,7 +107,7 @@ export class DemoReview extends LitElement {
                 >
                 </vaadin-text-area>
                 <vaadin-button
-                        arial-label="Submit your review"
+                        aria-label="Submit your review"
                         @click=${this._submit} class="button primary">
                     Submit
                 </vaadin-button>

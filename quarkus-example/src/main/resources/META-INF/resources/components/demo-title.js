@@ -45,7 +45,7 @@ export class DemoTitle extends LitElement {
             <div class="explanation">
                 This demo shows how an LLM can triage reviews automatically.
                 This frontend lets you write a review about a financial product and submit it to the backend.
-                The backend use LLM (GPT 3.5) to evaluate the review and provide a response.
+                The backend uses an LLM to evaluate the review and reply to it.
             </div>
         `
     }
