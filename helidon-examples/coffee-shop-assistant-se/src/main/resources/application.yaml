@@ -6,7 +6,7 @@ langchain4j:
   open-ai:
     chat-model:
       enabled: true
-      api-key: "demo"
+      api-key: "${OPENAI_API_KEY}"
       model-name: "gpt-4o-mini"
   rag:
     embedding-store-content-retriever:
