@@ -11,19 +11,15 @@ import org.testcontainers.containers.Neo4jContainer;
 
 import java.util.List;
 
-import static dev.langchain4j.internal.Utils.getOrDefault;
 import static dev.langchain4j.model.openai.OpenAiChatModelName.GPT_4_O_MINI;
 
 public class Neo4jContentRetrieverExample {
-    // You can use "demo" api key for demonstration purposes.
     // You can get your own OpenAI API key here: https://platform.openai.com/account/api-keys
-    public static final String OPENAI_API_KEY = getOrDefault(System.getenv("OPENAI_API_KEY"), "demo");
-    public static final String OPENAI_BASE_URL = "demo".equals(OPENAI_API_KEY) ? "http://langchain4j.dev/demo/openai/v1" : null;
+    public static final String OPENAI_API_KEY = System.getenv("OPENAI_API_KEY");
 
     public static void main(String[] args) {
         final OpenAiChatModel chatLanguageModel = OpenAiChatModel.builder()
                 .apiKey(OPENAI_API_KEY)
-                .baseUrl(OPENAI_BASE_URL)
                 .modelName(GPT_4_O_MINI)
                 .build();
 
