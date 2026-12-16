@@ -12,7 +12,7 @@ public class OpenAiEmbeddingModelExample {
     public static void main(String[] args) {
 
         EmbeddingModel embeddingModel = OpenAiEmbeddingModel.builder()
-                .apiKey("demo")
+                .apiKey(System.getenv("OPENAI_API_KEY"))
                 .modelName(TEXT_EMBEDDING_3_SMALL)
                 .build();
 

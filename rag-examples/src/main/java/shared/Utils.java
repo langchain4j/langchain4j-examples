@@ -11,11 +11,9 @@ import java.nio.file.PathMatcher;
 import java.nio.file.Paths;
 import java.util.Scanner;
 
-import static dev.langchain4j.internal.Utils.getOrDefault;
-
 public class Utils {
 
-    public static final String OPENAI_API_KEY = getOrDefault(System.getenv("OPENAI_API_KEY"), "demo");
+    public static final String OPENAI_API_KEY = System.getenv("OPENAI_API_KEY");
 
     public static void startConversationWith(Assistant assistant) {
         Logger log = LoggerFactory.getLogger(Assistant.class);

@@ -18,7 +18,6 @@ public class ServiceWithStreamingExample {
 
     public static void main(String[] args) throws Exception {
 
-        // Sorry, "demo" API key does not support streaming (yet). Please use your own key.
         StreamingChatModel model = OpenAiStreamingChatModel.builder()
                 .apiKey(ApiKeys.OPENAI_API_KEY)
                 .modelName(GPT_4_O_MINI)

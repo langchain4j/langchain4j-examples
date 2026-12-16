@@ -23,7 +23,6 @@ public class StreamingExamples {
 
         public static void main(String[] args) {
 
-            // Sorry, "demo" API key does not support streaming. Please use your own key.
             StreamingChatModel model = OpenAiStreamingChatModel.builder()
                     .apiKey(ApiKeys.OPENAI_API_KEY)
                     .modelName(GPT_4_O_MINI)
@@ -62,7 +61,6 @@ public class StreamingExamples {
 
         public static void main(String[] args) {
 
-            // Sorry, "demo" API key does not support streaming. Please use your own key.
             StreamingLanguageModel model = OpenAiStreamingLanguageModel.builder()
                     .apiKey(ApiKeys.OPENAI_API_KEY)
                     .modelName(GPT_3_5_TURBO_INSTRUCT)
